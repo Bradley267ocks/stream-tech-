@@ -1,0 +1,6 @@
+{
+  "name": "Streamtech Cooling Solutions",
+  "description": "Professional Air Conditioning, Refrigeration, and Ventilation services in South Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
